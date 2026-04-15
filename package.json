@@ -1,0 +1,13 @@
+{
+  "name": "annapurna-ration-system",
+  "version": "1.0.0",
+  "description": "Smart Ration Distribution System",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
